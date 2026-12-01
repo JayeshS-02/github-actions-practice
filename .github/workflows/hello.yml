@@ -1,0 +1,19 @@
+# Workflow
+# Should have name
+name : My First GitHub Actions Workflow
+
+on: 
+  workflow_dispatch:
+  
+#Jobs
+#Inside Workflow
+jobs:
+  say-hello:
+    
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print welcome message
+        run: echo "Hello! I am learning GitHub Actions."
+  
+
