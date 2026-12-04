@@ -1,5 +1,5 @@
-# THis code is Flask demo
-# FLask app test
+# This code is Flask demo
+# Flask app test
 
 from flask import Flask, render_template
 
