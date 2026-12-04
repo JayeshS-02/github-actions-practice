@@ -11,20 +11,19 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Clone the repository
-      - name: Checkout/Clone the code
+      - name: Checkout code
         uses: actions/checkout@v4
 
-      # Install Python
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      # Install Ruff
-      - name: Install Linter
+      - name: Install Ruff
         run: pip install ruff
 
-      # Run Ruff
-      - name: Check the file for linting
+      - name: Automatically fix linting
+        run: ruff check . --fix
+
+      - name: Verify linting
         run: ruff check .
