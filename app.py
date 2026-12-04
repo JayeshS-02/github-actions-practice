@@ -1,5 +1,5 @@
 # This code is Flask demo
-# Flask app test
+# Flask app test for linting
 
 from flask import Flask, render_template
 
