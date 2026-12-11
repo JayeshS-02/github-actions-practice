@@ -67,4 +67,5 @@ jobs:
         run: echo "APP_VERSION=1.0.0" >> "$GITHUB_ENV"
 
       - name: Display dynamic version
-        run: echo "Application version: $APP_VERSION"
+        run: |
+          echo "Application version: $APP_VERSION"
